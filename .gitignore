@@ -1,0 +1,20 @@
+# Generated output
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code
+.claude/
+
+# Source PDFs (large binaries)
+原始数据/
+
+# Raw data files
+timeinformation.txt
+
+# IDE
+.vscode/
+.idea/
